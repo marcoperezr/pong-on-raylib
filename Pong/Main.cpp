@@ -1,10 +1,20 @@
 #include "raylib.h"
-#include <stdio.h>
 
-using namespace std;
 int main() {
+	const int screenWidth = 960;
+	const int screenHeight = 540;
 
-	printf("git initial commit");
+	InitWindow(screenWidth, screenHeight, "Pong");
+	SetTargetFPS(60);
+
+	while (!WindowShouldClose()) {
+		BeginDrawing();
+
+		EndDrawing();
+	}
+
+
+	CloseWindow();
 	return 0;
 
 }
