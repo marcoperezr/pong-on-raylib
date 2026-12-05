@@ -1,16 +1,16 @@
-- [ ] Blank Window
-- [ ] Basic loop
+- [x] Blank Window
+- [x] Basic loop
 - [ ] Graphics
-	- [ ] Paddles
-	- [ ] Ball
+	- [x] Paddles
+	- [x] Ball
 	- [ ] Field
 
 - [ ] Ball physics
-	- [ ] Movement
-	- [ ] Edges of the screen
+	- [x] Movement
+	- [x] Edges of the screen
 
 - [ ] Paddle's movement
-	- [ ] User's
+	- [x] User's
 	- [ ] CPU'S
 
 - [ ] Collisions (paddle-ball)
