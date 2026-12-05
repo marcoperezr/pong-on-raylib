@@ -27,4 +27,4 @@ typedef struct Ball {
 
 void BallDraw(Ball ball);
 void PaddleDraw(Paddle paddle);
-
+void ScoreDraw(int score1, int score2);
