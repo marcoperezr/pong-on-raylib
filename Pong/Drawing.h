@@ -7,17 +7,17 @@ const int screenWidth = 960;
 const int screenHeight = 540;
 
 typedef struct Paddle {
-	int x;
-	int y;
-	int width;
-	int height;
+	float x;
+	float y;
+	float width;
+	float height;
 	int speed;
 	Color color;
 };
 
 typedef struct Ball {
-	int x;
-	int y;
+	float x;
+	float y;
 	int radius;
 	int speedX;
 	int speedY;

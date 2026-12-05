@@ -13,9 +13,13 @@ int main() {
 	while (!WindowShouldClose()) {
 		BeginDrawing();
 
+		// update game status
 		BallMovement(ball);
 		PaddleMovement(paddle1);
-
+		CPUMovement(paddle2, ball);
+		CheckCollision(ball, paddle1);
+		CheckCollision(ball, paddle2);
+		// draw game objects
 		ClearBackground(white);
 		BallDraw(ball);
 		PaddleDraw(paddle1);
